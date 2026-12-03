@@ -32,7 +32,7 @@
    "title": "Cuisinier Alternance H/F"
   },
   "698e5c1a2ba5fc475eeb502b": {
-   "first_seen": "2026-11-02T16:56:31.189486+00:00",
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
    "score": null,
    "status": "pushed_unscored",
    "title": "Apprenti Mecanicien H/F"
@@ -80,7 +80,7 @@
    "title": "Alternance - Assistant Chef de Projet Digital Performance H/F"
   },
   "6a346e667f27726a04971373": {
-   "first_seen": "2026-11-02T16:56:31.189486+00:00",
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
    "score": null,
    "status": "pushed_unscored",
    "title": "Alternance - Technicien de Laboratoire H/F"
@@ -266,7 +266,7 @@
    "title": "Alternant Business Analyst H/F"
   },
   "6ac02af90d871689a663c832": {
-   "first_seen": "2026-11-02T16:56:31.189486+00:00",
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
    "score": null,
    "status": "pushed_unscored",
    "title": "Alternance Développement RH & Comp&Ben Groupe H/F"
@@ -499,6 +499,18 @@
    "status": "pushed_unscored",
    "title": "Chargé de Projets Digitalisation & Amélioration Continue H/F"
   },
+  "6ae52293ec4f5594ab40d089": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Alternant Achat H/F"
+  },
+  "6ae52298ec4f5594ab40d19f": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Formation Cariste H/F"
+  },
   "6ae52621ec4f5594ab41142e": {
    "first_seen": "2026-11-14T14:01:40.980518+00:00",
    "score": null,
@@ -510,24 +522,6 @@
    "score": null,
    "status": "pushed_unscored",
    "title": "Formation cariste (H/F)"
-  },
-  "6ae7c552ec4f5594ab467bc2": {
-   "first_seen": "2026-11-02T16:56:31.189486+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Alternance Support Informatique H/F"
-  },
-  "6ae7c561ec4f5594ab467f2b": {
-   "first_seen": "2026-11-02T16:56:31.189486+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Alternant Ordonnancement et Planification en Contrat d'Apprentissage H/F"
-  },
-  "6ae7c5f7ec4f5594ab46a165": {
-   "first_seen": "2026-11-02T16:56:31.189486+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Alternance : Administrateur système et réseau (H/F)"
   },
   "6ae91615cc766074572b43db": {
    "first_seen": "2026-11-03T14:55:54.876747+00:00",
@@ -2191,6 +2185,12 @@
    "status": "pushed_unscored",
    "title": "Alternance Technicien d'usinage H/F"
   },
+  "6b0e00e2dfc2c41b753edeb4": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Mécanicien Monteur de Machines H/F"
+  },
   "6b0e00e5dfc2c41b753edefc": {
    "first_seen": "2026-12-02T04:12:56.454442+00:00",
    "score": null,
@@ -2221,6 +2221,24 @@
    "status": "pushed_unscored",
    "title": "Maroquinier industriel / Maroquinière industrielle (H/F)"
   },
+  "6b0e03dedfc2c41b753ee16a": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "ÉLECTROMÉCANICIEN DE MAINTENANCE INDUSTRIELLE H/F (H/F)"
+  },
+  "6b0e03dedfc2c41b753ee186": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Assistant de direction en alternance (H/F)"
+  },
+  "6b0e04aadfc2c41b753ee363": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Mécanicien Monteur de Machines (h/f)"
+  },
   "6b0e7e81795dcbb22f8953f7": {
    "first_seen": "2026-12-02T04:12:56.454442+00:00",
    "score": null,
@@ -2250,6 +2268,12 @@
    "score": null,
    "status": "pushed_unscored",
    "title": "Conducteur de ligne de fabrication (h/f)"
+  },
+  "6b0f5215dfc2c41b753ee628": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "ALTERNANCE : Ingénieure/ingénieur Méthodes Essais F/H"
   },
   "6b0f525edfc2c41b753ee6c2": {
    "first_seen": "2026-12-02T04:12:56.454442+00:00",
@@ -2286,6 +2310,12 @@
    "score": null,
    "status": "pushed_unscored",
    "title": "Data - Business Analyst Pricing - en Alternance H/F"
+  },
+  "6b0f5262dfc2c41b753ee759": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Conducteur de Ligne de Fabrication H/F"
   },
   "6b0f5263dfc2c41b753ee797": {
    "first_seen": "2026-12-02T04:12:56.454442+00:00",
@@ -2346,6 +2376,108 @@
    "score": null,
    "status": "pushed_unscored",
    "title": "Merchandise Planner - Bas seuls et besoins spécifiques"
+  },
+  "6b0fc1688747919c19cee329": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Employé / Employée de rayon"
+  },
+  "6b0fd741c0cb63bf29753fe9": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Apprenti Boucher Industriel (H/F)"
+  },
+  "6b1037de4ff2f5008fffced1": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Électricien Aéronautique débutant (h/f)"
+  },
+  "6b104c74688bf5201cbe6168": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Stagiaire Responsable d'Affaires Electriques H/F"
+  },
+  "6b104c75688bf5201cbe6169": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Stagiaire Gestion de projets techniques - Bureau d'Études H/F"
+  },
+  "6b10a3ef4ff2f5008fffcf74": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Électricien Aéronautique Débutant H/F"
+  },
+  "6b10a3f04ff2f5008fffcfb2": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Apprenti·e Progrès et Transformation Digitale - Direction Solution Pièce et Mro H/F"
+  },
+  "6b10a3f14ff2f5008fffcfc9": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Alternant ou Stagiaire Qhsse H/F"
+  },
+  "6b10a3f24ff2f5008fffcfd5": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Assistant Chef de Projet Marketing H/F"
+  },
+  "6b10a3f24ff2f5008fffcff0": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Agent de Nettoyage Industriel H/F"
+  },
+  "6b10a42b4ff2f5008fffd0cc": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Alternance (ou Stage) - Assistant Chef de Projet Formation H/F"
+  },
+  "6b10a6b44ff2f5008fffd546": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "ALTERNANCE : BTS Assistance technique d'ingénieur F/H"
+  },
+  "6b10a6b54ff2f5008fffd54d": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "ALTERNANCE : Bac Professionnel Maintenance / Électrotechnique ou BTS Maintenance Industriel F/H"
+  },
+  "6b10a6b54ff2f5008fffd552": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "ALTERNANCE: Master finance, contrôle de gestion F/H"
+  },
+  "6b10a6b54ff2f5008fffd555": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "ALTERNANCE: Master Gestion de production logistique et achat F/H"
+  },
+  "6b10a6b54ff2f5008fffd55d": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Ingénieur d'études nucléaire (H/F)"
+  },
+  "6b10a78c4ff2f5008fffd787": {
+   "first_seen": "2026-12-03T08:51:17.095238+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Agent de Nettoyage Industriel (h/f)"
   }
  }
 }
