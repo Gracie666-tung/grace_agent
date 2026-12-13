@@ -25,6 +25,12 @@
    "status": "pushed_unscored",
    "title": "Intermarche - Comptable H/F"
   },
+  "698e5be42ba5fc475eeb3287": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Cuisinier Alternance H/F"
+  },
   "698e5c1a2ba5fc475eeb502b": {
    "first_seen": "2026-12-03T08:51:17.095238+00:00",
    "score": null,
@@ -115,6 +121,12 @@
    "status": "pushed_unscored",
    "title": "Alternance Assistante de Direction H/F"
   },
+  "6a84d813dadca94871705245": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Pâtissier Alternance H/F"
+  },
   "6a84d833dadca948717059e7": {
    "first_seen": "2026-11-20T15:59:07.157295+00:00",
    "score": null,
@@ -156,12 +168,6 @@
    "score": null,
    "status": "pushed_unscored",
    "title": "Assistant·e Product Owner CRM - Alternance Octobre 2026 H/F"
-  },
-  "6aa5cd59e3e77bdfae2a281b": {
-   "first_seen": "2026-11-13T15:14:16.590237+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Consultant Alternant IT & Programmes de Transformation H/F"
   },
   "6aab130b9dceff7dd4ba0420": {
    "first_seen": "2026-11-18T16:19:35.416054+00:00",
@@ -457,6 +463,12 @@
    "status": "pushed_unscored",
    "title": "Alternant Recrutement F/H"
   },
+  "6af3a321cc766074572b79ea": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Préparateur de Commandes H/F"
+  },
   "6af3a326cc766074572b7a5f": {
    "first_seen": "2026-12-02T04:12:56.454442+00:00",
    "score": null,
@@ -481,6 +493,12 @@
    "status": "pushed_unscored",
    "title": "Chargé(e) de Planification"
   },
+  "6af4f4aacc766074572b8240": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Apprenti Vendeur H/F"
+  },
   "6af4f51ccc766074572b827c": {
    "first_seen": "2026-11-14T14:01:40.980518+00:00",
    "score": null,
@@ -493,41 +511,11 @@
    "status": "pushed_unscored",
    "title": "ALTERNANT GenAI Engineer Automatisation Logicielle (F/H)/112026"
   },
-  "6af646246c7c8924df536cc6": {
-   "first_seen": "2026-11-13T15:14:16.590237+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Alternant CRM Intelligence Artificielle & Automatisation Commerciale H/F"
-  },
-  "6af646246c7c8924df536cc8": {
-   "first_seen": "2026-11-13T15:14:16.590237+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Monteur Câbleur Industriel H/F"
-  },
   "6af646256c7c8924df536cd7": {
    "first_seen": "2026-11-21T15:12:55.702465+00:00",
    "score": null,
    "status": "pushed_unscored",
    "title": "Alternance en Ressources Humaines - Niveau Bac à Bac+2 H/F"
-  },
-  "6af646256c7c8924df536ce1": {
-   "first_seen": "2026-11-13T15:14:16.590237+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Alternance - Chef de Projet Junior - Pmo H/F"
-  },
-  "6af646276c7c8924df536d18": {
-   "first_seen": "2026-11-13T15:14:16.590237+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Technicien·ne Amélioration Continue - Alternance H/F"
-  },
-  "6af646286c7c8924df536d4b": {
-   "first_seen": "2026-11-13T15:14:16.590237+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Alternant Gestion de Projet & Conduite du Changement H/F"
   },
   "6af646966c7c8924df536d99": {
    "first_seen": "2026-11-14T14:01:40.980518+00:00",
@@ -540,30 +528,6 @@
    "score": null,
    "status": "pushed_unscored",
    "title": "Apprenti(e) Contrôle de Gestion (H/F)"
-  },
-  "6af649086c7c8924df536ea4": {
-   "first_seen": "2026-11-13T15:14:16.590237+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Controleur de gestion H/F"
-  },
-  "6af649096c7c8924df536f04": {
-   "first_seen": "2026-11-13T15:14:16.590237+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Alternance Assistant chef de projet Marketing Client & CRM (H/F)"
-  },
-  "6af649096c7c8924df536f06": {
-   "first_seen": "2026-11-13T15:14:16.590237+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Alternance - Chargé d'approvisionnement (H/F)"
-  },
-  "6af649096c7c8924df536f0e": {
-   "first_seen": "2026-11-13T15:14:16.590237+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Business Developer B2B en alternance - Sécurité électronique (H/F)"
   },
   "6af649c26c7c8924df536fbc": {
    "first_seen": "2026-11-14T14:01:40.980518+00:00",
@@ -1777,6 +1741,18 @@
    "status": "pushed_unscored",
    "title": "Alternant Apprenti Chef de Projet Marketing H/F"
   },
+  "6b173d702cebe08e43e78c50": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Secrétaire médical / Secrétaire médicale (H/F)"
+  },
+  "6b173d712cebe08e43e78c6f": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Boucher industriel / Bouchère industrielle (H/F)"
+  },
   "6b173d712cebe08e43e78c82": {
    "first_seen": "2026-12-12T22:59:00.545342+00:00",
    "score": null,
@@ -1812,6 +1788,12 @@
    "score": null,
    "status": "pushed_unscored",
    "title": "Stage - Correspondant QSE F/H"
+  },
+  "6b1827df0e90dac97d6ccdbd": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Employé polyvalent / Employée polyvalente de libre-service"
   },
   "6b188c2a2cebe08e43e78e3d": {
    "first_seen": "2026-12-12T22:59:00.545342+00:00",
@@ -1897,11 +1879,23 @@
    "status": "pushed_unscored",
    "title": "Contrôleur de gestion en alternance H/F"
   },
+  "6b19aaace4e25ae84dbb9efc": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Préparateur de Commandes (h/f)"
+  },
   "6b19de17be906286c1492d44": {
    "first_seen": "2026-12-12T22:59:00.545342+00:00",
    "score": null,
    "status": "pushed_unscored",
    "title": "Chargé Sst Régional Nouvelle Aquitaine - Alternance H/F"
+  },
+  "6b19de18be906286c1492d69": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Employé Libre Service Cqp en Alternance H/F"
   },
   "6b19de18be906286c1492d6a": {
    "first_seen": "2026-12-12T00:19:59.814871+00:00",
@@ -1915,11 +1909,29 @@
    "status": "pushed_unscored",
    "title": "Alternant - Contrôle de Gestion H/F"
   },
+  "6b19de19be906286c1492d97": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Assistant CRM Franchise Internationale - Alternance H/F"
+  },
   "6b19de1abe906286c1492dbc": {
    "first_seen": "2026-12-12T00:19:59.814871+00:00",
    "score": null,
    "status": "pushed_unscored",
    "title": "Alternance - Growth Marketing H/F"
+  },
+  "6b19de1abe906286c1492dca": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Employé Libre Service Cqp en Alternance H/F"
+  },
+  "6b19e07abe906286c1492e11": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Ingénieur / Ingénieure R&D en industrie (404441) (H/F)"
   },
   "6b19e081be906286c1492f9e": {
    "first_seen": "2026-12-12T00:19:59.814871+00:00",
@@ -1932,6 +1944,12 @@
    "score": null,
    "status": "pushed_unscored",
    "title": "E.Leclerc - Alternant - Contrôle de gestion - H/F"
+  },
+  "6b1a63110e90dac97d6d6355": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Chargé(e) SST Régional Nouvelle Aquitaine - alternance H/F"
   },
   "6b1a819c7350239bcf4517aa": {
    "first_seen": "2026-12-12T00:19:59.814871+00:00",
@@ -1957,11 +1975,35 @@
    "status": "pushed_unscored",
    "title": "Office Manager Finance Alternance H/F"
   },
+  "6b1b2fac2520638729898f50": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Assistant conformité CEE & RSE en alternance H/F"
+  },
+  "6b1b32162520638729899178": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Opérateur(trice) salle blanche en production microélectronique (H/F)"
+  },
   "6b1b321825206387298991ec": {
    "first_seen": "2026-12-12T00:19:59.814871+00:00",
    "score": null,
    "status": "pushed_unscored",
    "title": "ALTERNANCE - Assistant(e) Événementiel & Animations (H/F)"
+  },
+  "6b1bbbe80e90dac97d6dd126": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Responsable contrôle qualité"
+  },
+  "6b1c32dc0e90dac97d6dfff6": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Stagiaire Responsable d'Affaires Electriques H/F"
   },
   "6b1c32dc7350239bcf45a169": {
    "first_seen": "2026-12-12T22:59:00.545342+00:00",
@@ -2010,6 +2052,42 @@
    "score": null,
    "status": "pushed_unscored",
    "title": "AGENT DE PRODUCTION H/F"
+  },
+  "6b1cf6784a20adeb8548ec56": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Conducteur de ligne de production Agro alimentaire H/F"
+  },
+  "6b1cf6784a20adeb8548ec57": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Alternance Etinceleur électroérosion H/F"
+  },
+  "6b1d07b3285fb2371c223b3a": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "STAGE - Chargé de recrutement (H/F)"
+  },
+  "6b1d2ec54a20adeb8548ec59": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Stage 2027 - Stage Ingénieur en développement et industrialisation de solutions basées sur l'IA pour répondre aux besoi…"
+  },
+  "6b1d563b67cd10e2de918e11": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Dessinateur / Dessinatrice d'études en électricité et électronique"
+  },
+  "6b1dd29a4a20adeb8548ec8b": {
+   "first_seen": "2026-12-13T22:43:17.917713+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Office Manager Finance Alternance H/F"
   }
  }
 }
