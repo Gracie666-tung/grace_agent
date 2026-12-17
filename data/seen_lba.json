@@ -223,35 +223,11 @@
    "status": "pushed_unscored",
    "title": "Responsable Organisation et Méthodes en Alternance H/F"
   },
-  "6ad14e4518139f73ced8aa3f": {
-   "first_seen": "2026-11-16T16:53:35.250527+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Employé de Rayon Non Alimentaire Titre Professionnel en Alternance H/F"
-  },
   "6ad14e4518139f73ced8aa40": {
    "first_seen": "2026-12-12T22:59:00.545342+00:00",
    "score": null,
    "status": "pushed_unscored",
    "title": "Boucher - en Alternance H/F"
-  },
-  "6ad14e4518139f73ced8aa44": {
-   "first_seen": "2026-11-16T16:53:35.250527+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Employé de Rayon Non Alimentaire Titre Professionnel en Alternance H/F"
-  },
-  "6ad14e4518139f73ced8aa6c": {
-   "first_seen": "2026-11-16T16:53:35.250527+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Employé de Rayon Alimentaire Titre Professionnel en Alternance H/F"
-  },
-  "6ad14e4618139f73ced8aaa3": {
-   "first_seen": "2026-11-16T16:53:35.250527+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Employé de Rayon Alimentaire Titre Professionnel en Alternance H/F"
   },
   "6ad29fb075ec98a5c11450fe": {
    "first_seen": "2026-11-21T15:12:55.702465+00:00",
@@ -2088,6 +2064,54 @@
    "score": null,
    "status": "pushed_unscored",
    "title": "Chargé(e) d'ordonnance H/F"
+  },
+  "6b2258ed7fe9cac7248a7378": {
+   "first_seen": "2026-12-17T14:04:43.395825+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Alternant Gestion des outillages et des Stocks Industriels H/F"
+  },
+  "6b22b34eec80293a23cab878": {
+   "first_seen": "2026-12-17T14:04:43.395825+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Employé / Employée de rayon boulangerie et pâtisserie"
+  },
+  "6b22c4f9c1b7c9a2b4a85c32": {
+   "first_seen": "2026-12-17T14:04:43.395825+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Stagiaire Responsable d'Affaires Electriques H/F"
+  },
+  "6b2318264a20adeb8548fba1": {
+   "first_seen": "2026-12-17T14:04:43.395825+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Alternant Contrôleur de Gestion - Bouvron (44) - 24 mois F/H"
+  },
+  "6b231b294a20adeb8548ff64": {
+   "first_seen": "2026-12-17T14:04:43.395825+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Opérateur(trice) de production (H/F)"
+  },
+  "6b231b2b4a20adeb8548ffb6": {
+   "first_seen": "2026-12-17T14:04:43.395825+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Opérateur(trice) de production (H/F)"
+  },
+  "6b231b2b4a20adeb8548ffdd": {
+   "first_seen": "2026-12-17T14:04:43.395825+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Gestion des outillages et des Stocks Industriels en alternance (H/F)"
+  },
+  "6b231c154a20adeb8549003a": {
+   "first_seen": "2026-12-17T14:04:43.395825+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Alternant Responsable Supply Chain Gamme Permanente/Action (H/F)"
   }
  }
 }
