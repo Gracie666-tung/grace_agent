@@ -1,30 +1,6 @@
 {
  "key_alert_sent": false,
  "seen": {
-  "68704593a2471b6c1f1da7ee": {
-   "first_seen": "2026-11-25T17:53:20.975056+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Assistant Chef de Projet Digital & E-commerce (H/F)"
-  },
-  "6968b84f2fd23d7ccdf72d68": {
-   "first_seen": "2026-11-23T19:07:09.377366+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Gestionnaire de Stock - Magasinier H/F"
-  },
-  "6968b8512fd23d7ccdf72ec7": {
-   "first_seen": "2026-11-23T19:07:09.377366+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Hote - Esse de Caisse Alternance H/F"
-  },
-  "6968b8642fd23d7ccdf738dd": {
-   "first_seen": "2026-11-23T19:07:09.377366+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Intermarche - Comptable H/F"
-  },
   "698e5be42ba5fc475eeb3287": {
    "first_seen": "2026-12-13T22:43:17.917713+00:00",
    "score": null,
@@ -37,18 +13,6 @@
    "status": "pushed_unscored",
    "title": "Apprenti Mecanicien H/F"
   },
-  "699f7f851e68753a541bffe9": {
-   "first_seen": "2026-11-23T19:07:09.377366+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Poissonnier - en Alternance H/F"
-  },
-  "69bf241ca78b36212d76da38": {
-   "first_seen": "2026-11-24T18:45:33.769580+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Alternance - Conducteur de Travaux Mobilité 59 H/F"
-  },
   "6a346e177f27726a04970197": {
    "first_seen": "2026-12-12T22:59:00.545342+00:00",
    "score": null,
@@ -57,18 +21,6 @@
   },
   "6a346e667f27726a04971373": {
    "first_seen": "2026-12-03T08:51:17.095238+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Alternance - Technicien de Laboratoire H/F"
-  },
-  "6a346e667f27726a04971375": {
-   "first_seen": "2026-11-24T18:45:33.769580+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Alternance - Technicien de Laboratoire H/F"
-  },
-  "6a346e667f27726a0497137b": {
-   "first_seen": "2026-11-24T18:45:33.769580+00:00",
    "score": null,
    "status": "pushed_unscored",
    "title": "Alternance - Technicien de Laboratoire H/F"
@@ -139,12 +91,6 @@
    "status": "pushed_unscored",
    "title": "Responsable Projets en Alternance H/F"
   },
-  "6ab59ee068233dbb8f6a9cca": {
-   "first_seen": "2026-11-25T17:53:20.975056+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Alternance - Assistant Sourcing et Licensing de Medicaments H/F"
-  },
   "6ac02a970d871689a663b203": {
    "first_seen": "2026-12-02T04:12:56.454442+00:00",
    "score": null,
@@ -186,42 +132,6 @@
    "score": null,
    "status": "pushed_unscored",
    "title": "Cheffe - Chef de Projet - Alternance H/F"
-  },
-  "6ad7e5b576e8f92c0ea52558": {
-   "first_seen": "2026-11-24T18:45:33.769580+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Assistant Commercial en Apprentissage H/F"
-  },
-  "6ada88bbd61b4915a03dca89": {
-   "first_seen": "2026-11-23T19:07:09.377366+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Alternant Planificateur et Analyste Supply Chain H/F"
-  },
-  "6ada88bcd61b4915a03dcaed": {
-   "first_seen": "2026-11-23T19:07:09.377366+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Peintre Industriel Montreverd H/F"
-  },
-  "6ada88bdd61b4915a03dcb01": {
-   "first_seen": "2026-11-23T19:07:09.377366+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Peintre Industriel Bournezeau H/F"
-  },
-  "6ada88bdd61b4915a03dcb0b": {
-   "first_seen": "2026-11-23T19:07:09.377366+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Carrefour Links Chef de Projet Data - Alternance H/F"
-  },
-  "6add2babec4f5594ab3d85f1": {
-   "first_seen": "2026-11-25T17:53:20.975056+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Alternant Supply Chain & Amélioration Continue Europe - Bourgbarré 35 H/F"
   },
   "6adfdc92ec4f5594ab3ea305": {
    "first_seen": "2026-11-27T17:21:14.602794+00:00",
@@ -331,179 +241,17 @@
    "status": "pushed_unscored",
    "title": "FORMATION ELECTRICIEN INDUSTRIEL H/F"
   },
-  "6b00d4abde83093b496eacf4": {
-   "first_seen": "2026-11-24T18:45:33.769580+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Mesure POEI : Tuyauteur / Tuyauteuse (H/F)"
-  },
-  "6b047f25879ca39b3c0cc4dd": {
-   "first_seen": "2026-11-24T18:45:33.769580+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Alternant - Chargé des opérations techniques et administratives (H/F)"
-  },
-  "6b04c668de83093b496ebfff": {
-   "first_seen": "2026-11-24T18:45:33.769580+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Assistant Chef de Projet E-Commerce en Alternance H/F"
-  },
-  "6b04c66cde83093b496ec058": {
-   "first_seen": "2026-11-24T18:45:33.769580+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Assistant Transport H/F"
-  },
-  "6b04c917de83093b496ec185": {
-   "first_seen": "2026-11-24T18:45:33.769580+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Apprenti EQUIPIER POLYVALENT DU COMMERCE (H/F)"
-  },
-  "6b04c917de83093b496ec19b": {
-   "first_seen": "2026-11-24T18:45:33.769580+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Apprenti Équipier polyvalent du commerce (H/F)"
-  },
-  "6b04c917de83093b496ec1a1": {
-   "first_seen": "2026-11-24T18:45:33.769580+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Apprenti Équipier polyvalent du commerce (H/F)"
-  },
-  "6b04c919de83093b496ec202": {
-   "first_seen": "2026-11-24T18:45:33.769580+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "MONTEURS-CÂBLEURS EN ÉLECTRONIQUE (H/F)"
-  },
-  "6b04c919de83093b496ec214": {
-   "first_seen": "2026-11-24T18:45:33.769580+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Alternant(e) Conseiller(ère) de vente Téléphonie & Commerce (H/F)"
-  },
-  "6b04c91ade83093b496ec21b": {
-   "first_seen": "2026-11-24T18:45:33.769580+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Conducteur(rice) de ligne de production A FORMER - FORUM RIEUMES (H/F)"
-  },
-  "6b04c91fde83093b496ec33f": {
-   "first_seen": "2026-11-24T18:45:33.769580+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Logisticien en alternance (H/F)"
-  },
-  "6b04c921de83093b496ec3a4": {
-   "first_seen": "2026-11-24T18:45:33.769580+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Technicien de bureau d'études en électricité des bâtiments (H/F)"
-  },
-  "6b04c922de83093b496ec3e1": {
-   "first_seen": "2026-11-24T18:45:33.769580+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Employé commercial en chocolaterie en apprentissage #SUC12884 (H/F)"
-  },
-  "6b04c922de83093b496ec3fe": {
-   "first_seen": "2026-11-24T18:45:33.769580+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Technicien.ne en Logistique d'Entreposage en apprentissage #SUC14349 (H/F)"
-  },
-  "6b04c9dcde83093b496ec49b": {
-   "first_seen": "2026-11-24T18:45:33.769580+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Formation monteur electricien industriel H/F"
-  },
-  "6b04c9dcde83093b496ec4af": {
-   "first_seen": "2026-11-24T18:45:33.769580+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Assistant Chef de Projet E-Commerce en alternance H/F"
-  },
-  "6b055209879ca39b3c0cfa2c": {
-   "first_seen": "2026-11-25T17:53:20.975056+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Employé polyvalent / Employée polyvalente de libre-service"
-  },
-  "6b061730de83093b496ec4dc": {
-   "first_seen": "2026-11-25T17:53:20.975056+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "ALTERNANCE - Chargé d'Affaires F/H"
-  },
-  "6b0617f1de83093b496ec575": {
-   "first_seen": "2026-11-25T17:53:20.975056+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Alternance - Data Analyst H/F"
-  },
-  "6b0617f5de83093b496ec62a": {
-   "first_seen": "2026-11-25T17:53:20.975056+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Gestionnaire de Stock - Magasinier H/F"
-  },
-  "6b061836de83093b496ec692": {
-   "first_seen": "2026-11-25T17:53:20.975056+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Assistant(e) Transport"
-  },
-  "6b061837de83093b496ec69f": {
-   "first_seen": "2026-11-25T17:53:20.975056+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Alternance Logisticien(ne) H/F"
-  },
-  "6b061ab8de83093b496eca93": {
-   "first_seen": "2026-11-25T17:53:20.975056+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Technicien contrôle qualité (H/F)"
-  },
-  "6b061abbde83093b496ecb65": {
-   "first_seen": "2026-11-25T17:53:20.975056+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Assistant Achats / Supply Chain H/F"
-  },
-  "6b061abfde83093b496ecc61": {
-   "first_seen": "2026-11-25T17:53:20.975056+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Alternance - Assistant chef de produit marketing services F/H"
-  },
   "6b061b88de83093b496ecf25": {
-   "first_seen": "2026-11-25T17:53:20.975056+00:00",
+   "first_seen": "2026-12-26T14:01:27.337573+00:00",
    "score": null,
    "status": "pushed_unscored",
    "title": "FORMATION ELECTRICIEN INDUSTRIEL H/F"
   },
   "6b061b88de83093b496ecf26": {
-   "first_seen": "2026-11-25T17:53:20.975056+00:00",
+   "first_seen": "2026-12-26T14:01:27.337573+00:00",
    "score": null,
    "status": "pushed_unscored",
    "title": "FORMATION ELECTRICIEN INDUSTRIEL H/F"
-  },
-  "6b061b88de83093b496ecf2b": {
-   "first_seen": "2026-11-25T17:53:20.975056+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Technicien contrôle qualité formation en industrie aéronautique (H/F)"
-  },
-  "6b061b88de83093b496ecf2c": {
-   "first_seen": "2026-11-25T17:53:20.975056+00:00",
-   "score": null,
-   "status": "pushed_unscored",
-   "title": "Technicien contrôle qualité formation en industrie aéronautique (H/F)"
   },
   "6b0768c501bbb0090c4b380a": {
    "first_seen": "2026-11-26T17:38:20.949810+00:00",
@@ -1765,6 +1513,12 @@
    "status": "pushed_unscored",
    "title": "Chef de Projet Réseau F/H"
   },
+  "6b291050ec80293a23cc3f3b": {
+   "first_seen": "2026-12-26T14:01:27.337573+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Assistant(e) Achats, Supply Chain & Logistique (H/F) – Master"
+  },
   "6b2941aeec80293a23cc5868": {
    "first_seen": "2026-12-22T14:52:39.283406+00:00",
    "score": null,
@@ -1848,6 +1602,72 @@
    "score": null,
    "status": "pushed_unscored",
    "title": "Comptable : alternance ou stage de fin d'études (H/F)"
+  },
+  "6b2baf4e5b84e845d6feabd6": {
+   "first_seen": "2026-12-26T14:01:27.337573+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Electricien Industriel en alternance H/F"
+  },
+  "6b2baf4e5b84e845d6feabd7": {
+   "first_seen": "2026-12-26T14:01:27.337573+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Electricien Industriel en alternance H/F"
+  },
+  "6b2bd729ec80293a23cd0c9c": {
+   "first_seen": "2026-12-26T14:01:27.337573+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Stagiaire Gestion de projets techniques - Bureau d'Études H/F"
+  },
+  "6b2bd72aec80293a23cd0c9d": {
+   "first_seen": "2026-12-26T14:01:27.337573+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Stagiaire Responsable d'Affaires Electriques H/F"
+  },
+  "6b2be79a5b84e845d6feabdb": {
+   "first_seen": "2026-12-26T14:01:27.337573+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Electricien Industriel (h/f)"
+  },
+  "6b2be79a5b84e845d6feabdd": {
+   "first_seen": "2026-12-26T14:01:27.337573+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Alternant(e) RSE (H/F)"
+  },
+  "6b2c1fd25b84e845d6feabed": {
+   "first_seen": "2026-12-26T14:01:27.337573+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Alternance Technicien d'usinage H/F"
+  },
+  "6b2c53035b84e845d6feac49": {
+   "first_seen": "2026-12-26T14:01:27.337573+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Alternance - Master QHSE F/H"
+  },
+  "6b2c53035b84e845d6feac4e": {
+   "first_seen": "2026-12-26T14:01:27.337573+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Alternance Master Management des Risques Industriels QHSE F/H"
+  },
+  "6b2c55e75b84e845d6feaf5e": {
+   "first_seen": "2026-12-26T14:01:27.337573+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Electricien Industriel en alternance H/F"
+  },
+  "6b2c55e85b84e845d6feafbb": {
+   "first_seen": "2026-12-26T14:01:27.337573+00:00",
+   "score": null,
+   "status": "pushed_unscored",
+   "title": "Electricien Industriel en alternance H/F"
   }
  }
 }
